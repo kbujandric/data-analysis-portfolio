@@ -1,0 +1,31 @@
+# R and RStudio files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.httr-oauth
+
+# Large data files
+*.csv
+*.xlsx
+*.xls
+*.RData
+*.rds
+
+# Tableau packaged workbooks (contain embedded data)
+*.twbx
+*.tdsx
+
+# Large images from R outputs
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# But ALLOW screenshots in visualization folders
+!*/visualizations/screenshots/*.png
+!*/visualizations/screenshots/*.jpg
+
+# System files
+.DS_Store
+Thumbs.db
